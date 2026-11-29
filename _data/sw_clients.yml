@@ -1148,6 +1148,58 @@
         SASL:
           - plain
 
+    - name: Nickline
+      link: https://nickline.lobbykit.net/
+      os:
+        - ios
+      support:
+        stable:
+          account-notify:
+          account-tag:
+          away-notify:
+          batch:
+          cap-3.1:
+          cap-3.2:
+          cap-notify:
+          channel-rename: 1.2+
+          chathistory:
+          chghost:
+          echo-message:
+          extended-join:
+          extended-monitor: 1.2+
+          invite-notify:
+          labeled-response:
+          message-redaction:
+          message-tags:
+          monitor:
+          msgid:
+          multi-prefix:
+          multiline:
+          no-implicit-names: 1.2+
+          pre-away: 1.2+
+          read-marker:
+          sasl-3.1:
+          server-time:
+          setname:
+          standard-replies:
+          sts: 1.2+
+          userhost-in-names:
+          utf8only: 1.2+
+          whox:
+          # Client tags
+          react-client-tag:
+          reply-client-tag:
+          typing-client-tag:
+        SASL:
+          external: 1.2+
+          plain:
+          scram-sha-256: 1.2+
+      partial:
+        stable:
+          bot-mode: Bot detection via WHO, WHOIS and message tags (1.2+)
+          client-batch: Outbound draft/multiline batches
+          sasl-3.2: Uses the advertised mechanism list at registration
+
     - name: Palaver
       # ref: https://palaverapp.com/guides/capabilities.html
       # maintainer: kylef
