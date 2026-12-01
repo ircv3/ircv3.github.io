@@ -1148,6 +1148,49 @@
         SASL:
           - plain
 
+    - name: Oh, Relay?
+      # ref: the capabilities the app requests (IRCSession.defaultCapabilities; source not public). Built for
+      # soju: it also uses soju.im/bouncer-networks, soju.im/read and soju.im/webpush (draft/webpush).
+      link: https://apps.apple.com/app/oh-relay/id6832114158
+      ai: true
+      os:
+        - ios
+      support:
+        stable:
+          account-tag:
+          away-notify:
+          batch:
+          cap-3.1:
+          cap-3.2:
+          cap-notify:
+          channel-rename:
+          chathistory:
+          chghost:
+          echo-message:
+          extended-join:
+          invite-notify:
+          labeled-response:
+          message-tags:
+          monitor:
+          msgid:
+          multi-prefix:
+          pre-away:
+          read-marker:
+          sasl-3.1:
+          sasl-3.2:
+          server-time:
+          setname:
+          standard-replies:
+          whox:
+          # Client tags
+          typing-client-tag:
+        SASL:
+          - external
+          - plain
+      partial:
+        stable:
+          no-implicit-names: "draft cap"
+
     - name: Palaver
       # ref: https://palaverapp.com/guides/capabilities.html
       # maintainer: kylef
