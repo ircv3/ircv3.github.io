@@ -1148,6 +1148,62 @@
         SASL:
           - plain
 
+    - name: motd
+      # ref: https://github.com/trevarj/motd/tree/4087c65161f1389002ddd65d23cb9c911824f604
+      link: https://trevs.site/motd/
+      ai: true
+      os:
+        - android
+      support:
+        stable:
+          account-notify:
+          account-registration:
+          account-tag:
+          away-notify:
+          batch:
+          bot-mode: Identification
+          cap-3.1:
+          cap-3.2:
+          cap-notify:
+          channel-rename:
+          chathistory:
+          chghost:
+          client-batch: Multiline only
+          echo-message:
+          extended-join:
+          extended-monitor:
+          invite-notify:
+          labeled-response:
+          message-redaction:
+          message-tags:
+          metadata: v2 and v3
+          monitor:
+          msgid:
+          multi-prefix:
+          multiline:
+          network-icon:
+          no-implicit-names:
+          pre-away:
+          read-marker:
+          sasl-3.1:
+          sasl-3.2:
+          server-time:
+          setname:
+          standard-replies:
+          sts:
+          userhost-in-names:
+          utf8only:
+          websockets:
+          whox:
+          # Client tags
+          channel-context-client-tag:
+          react-client-tag:
+          reply-client-tag:
+          typing-client-tag:
+        SASL:
+          - external
+          - plain
+
     - name: Palaver
       # ref: https://palaverapp.com/guides/capabilities.html
       # maintainer: kylef
