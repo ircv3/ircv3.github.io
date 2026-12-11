@@ -1059,6 +1059,34 @@
           channel-context-client-tag: "draft cap"
           no-implicit-names: "draft cap"
 
+    - name: Harbor
+      link: https://harborirc.app
+      os:
+        - android
+        - ios
+      support:
+        stable:
+          account-notify:
+          away-notify:
+          batch:
+          cap-3.1:
+          cap-3.2:
+          cap-notify:
+          chghost:
+          echo-message:
+          extended-join:
+          invite-notify:
+          message-tags:
+          multi-prefix:
+          sasl-3.1:
+          server-time:
+          userhost-in-names:
+        SASL:
+          - plain
+      partial:
+        stable:
+          chathistory: "soju connections only"
+
     - name: IRCCloud
       # maintainer: jwheare
       link: https://www.irccloud.com
