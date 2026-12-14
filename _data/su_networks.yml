@@ -452,7 +452,42 @@
         stable:
           bot-mode: Draft
           message-tags: Filtered client tags
-    - name: Rizon
+    - name: PriyoBD
+    ircd-ver: UnrealIRCd-6.2.8
+    net-address:
+      link: ircs://irc.priyobd.com:6697/
+      display: irc.priyobd.com
+    link: https://priyobd.com/
+    support:
+      stable:
+        account-notify:
+        account-tag:
+        away-notify:
+        batch:
+        cap-3.1:
+        cap-3.2:
+        cap-notify:
+        chathistory:
+        chghost:
+        echo-message:
+        extended-join:
+        extended-monitor:
+        invite-notify:
+        labeled-response:
+        monitor:
+        multi-prefix:
+        multiline:
+        no-implicit-names:
+        sasl-3.1:
+        sasl-3.2:
+        server-time:
+        setname:
+        standard-replies:
+        userhost-in-names:
+      partial:
+        stable:
+          message-tags: Filtered client tags
+  - name: Rizon
       ircd-ver: plexus-4
       net-address:
         link: ircs://irc.rizon.net:6697/
