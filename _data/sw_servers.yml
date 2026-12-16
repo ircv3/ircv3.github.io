@@ -111,8 +111,8 @@
           no-implicit-names: "draft cap"
 
     - name: ferrixd
-      # ref: https://josunlp.github.io/ferrixd/reference/capabilities
-      link: https://github.com/JosunLP/ferrixd
+      # ref: https://ferrixd.github.io/ferrixd/reference/capabilities
+      link: https://github.com/ferrixd/ferrixd
       ai: true
       support:
         stable:
@@ -144,6 +144,7 @@
           multiline:
           network-icon:
           no-implicit-names:
+          oper-tag:
           pre-away:
           read-marker:
           sasl-3.1:
