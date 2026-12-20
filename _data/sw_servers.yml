@@ -217,8 +217,8 @@
           websockets:
           whox:
     - name: juno
-      # ref: $mod->register_capability() calls in https://github.com/cooper/juno/search?q=$mod->register_capability
-      link: https://github.com/cooper/juno
+      # ref: $mod->register_capability() calls in https://git.gay/rlygd/juno/search/branch/main?path=&q=%24mod-%3Eregister_capability&mode=exact
+      link: https://git.gay/rlygd/juno
       support:
         stable:
           account-notify:
