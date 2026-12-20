@@ -129,6 +129,41 @@
   note: >
     These are real-world networks that have agreed to be listed on this page and support some level of IRCv3 functionality. This is by no means an exhaustive list, just a number of networks that support IRCv3 specs.
   software:
+    - name: BashFail
+      ircd-ver: UnrealIRCd-6
+      net-address:
+        link: ircs://irc.bash.fail:6697/
+        display: irc.bash.fail
+      link: https://bash.fail/
+      support:
+        stable:
+          account-notify:
+          account-tag:
+          away-notify:
+          batch:
+          cap-3.1:
+          cap-3.2:
+          cap-notify:
+          chghost:
+          echo-message:
+          extended-isupport:
+          extended-join:
+          extended-monitor:
+          invite-notify:
+          labeled-response:
+          message-tags:
+          monitor:
+          multi-prefix:
+          multiline:
+          no-implicit-names:
+          sasl-3.1:
+          sasl-3.2:
+          server-time:
+          setname:
+          standard-replies:
+          sts:
+          userhost-in-names:
+          whox:
     - name: BonoboNET
       ircd-ver: unrealircd-6
       net-address:
