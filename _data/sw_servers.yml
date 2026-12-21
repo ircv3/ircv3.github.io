@@ -264,6 +264,48 @@
       na:
         stable:
           webirc:
+    - name: SekurIRCd
+      link: https://github.com/gcanosa/SekurIRCd
+      ai: true
+      support:
+        stable:
+          account-notify:
+          account-registration:
+          account-tag:
+          away-notify:
+          batch:
+          bot-mode:
+          cap-3.1:
+          cap-3.2:
+          cap-notify:
+          channel-rename:
+          chathistory:
+          chghost:
+          echo-message:
+          event-playback:
+          extended-isupport:
+          extended-join:
+          extended-monitor:
+          invite-notify:
+          labeled-response:
+          message-redaction:
+          message-tags:
+          monitor:
+          msgid:
+          multi-prefix:
+          multiline:
+          no-implicit-names:
+          pre-away:
+          read-marker:
+          sasl-3.1:
+          sasl-3.2:
+          server-time:
+          setname:
+          standard-replies:
+          userhost-in-names:
+          utf8only:
+          whox:
+
     - name: Solanum
       # ref: https://github.com/solanum-ircd/solanum/search?q=%28"capability_put%28cli_capindex"+OR+MAPI_CAP_CLIENT%29
       link: https://github.com/solanum-ircd/solanum
