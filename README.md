@@ -48,6 +48,15 @@ You should make sure your manually installed local versions match that of [GitHu
 4. Add relevant numerics/capabilities/isupport tokens/... to `_data/registry.yml` and `_data/standard_replies_registry.yml`
 5. Add the relevant support to the data files!
 
+## Adding new IRC software
+
+Only software actively developed for at least one year are allowed on the support tables. This avoids cluttering the support tables with throwaway projects.
+The lifetime of a new project reusing an old name is counted since the new project was first released.
+
+Depending on the type of software, add it to the relevant `_data/sw_*` file.
+
+Same for IRC networks (which must be online for at least one year), which go to `su_networks.yml`.
+
 ## Licenses
 
 The RSS XML feed template was sourced from the [Jekyll RSS Feed Templates](https://github.com/snaptortoise/jekyll-rss-feeds) repo, and is used under this MIT license:
