@@ -50,7 +50,7 @@ You should make sure your manually installed local versions match that of [GitHu
 
 ## Adding new IRC software
 
-Only software actively developed for at least one year are allowed on the support tables. This avoids cluttering the support tables with throwaway projects.
+Only software actively developed for at least one year is allowed on the support tables. This avoids cluttering the support tables with throwaway projects.
 The lifetime of a new project reusing an old name is counted since the new project was first released.
 
 Depending on the type of software, add it to the relevant `_data/sw_*` file.
