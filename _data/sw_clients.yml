@@ -304,6 +304,56 @@
           - external
           - plain
 
+    - name: iSekur
+      link: https://github.com/gcanosa/iSekur
+      ai: true
+      support:
+        stable:
+          account-notify:
+          account-registration:
+          account-tag:
+          away-notify:
+          batch:
+          bot-mode:
+          cap-3.1:
+          cap-3.2:
+          cap-notify:
+          channel-context-client-tag:
+          channel-rename:
+          chathistory:
+          chghost:
+          echo-message:
+          event-playback:
+          extended-join:
+          extended-monitor:
+          invite-notify:
+          labeled-response:
+          message-redaction:
+          message-tags:
+          monitor:
+          msgid:
+          multi-prefix:
+          multiline:
+          no-implicit-names:
+          pre-away:
+          react-client-tag:
+          read-marker:
+          reply-client-tag:
+          sasl-3.1:
+          sasl-3.2:
+          server-time:
+          setname:
+          standard-replies:
+          sts:
+          typing-client-tag:
+          userhost-in-names:
+          utf8only:
+          whox:
+        SASL:
+          external:
+          plain:
+          scram-sha-256:
+
     - name: Konversation
       # ref: Server::initCapablityNames() in hhttps://github.com/KDE/konversation/blob/master/src/irc/server.cpp
       # https://github.com/KDE/konversation/blob/a8ac257a30d0c56635a35b12bdb59c45b5868c37/src/irc/inputfilter.cpp#L1283

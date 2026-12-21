@@ -467,6 +467,51 @@
           multi-prefix:
           sasl-3.1:
           userhost-in-names:
+    - name: SekurNet
+      ircd-ver: SekurIRCd-1.3.7
+      net-address:
+        link: ircs://irc.sekurnet.org:6697/
+        display: irc.sekurnet.org
+      link: https://www.sekurnet.org
+      support:
+        stable:
+          account-notify:
+          account-registration:
+          account-tag:
+          away-notify:
+          batch:
+          bot-mode:
+          cap-3.1:
+          cap-3.2:
+          cap-notify:
+          channel-rename:
+          chathistory:
+          chghost:
+          echo-message:
+          event-playback:
+          extended-isupport:
+          extended-join:
+          extended-monitor:
+          invite-notify:
+          labeled-response:
+          message-redaction:
+          message-tags:
+          monitor:
+          msgid:
+          multi-prefix:
+          multiline:
+          no-implicit-names:
+          pre-away:
+          read-marker:
+          sasl-3.1:
+          sasl-3.2:
+          server-time:
+          setname:
+          standard-replies:
+          userhost-in-names:
+          utf8only:
+          whox:
+
     - name: Snoonet
       ircd-ver: InspIRCd-3
       net-address:
